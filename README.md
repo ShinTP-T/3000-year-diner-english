@@ -336,8 +336,9 @@ by the player are kept.
 JWS led the project, made the translation decisions and play-tested the game. The translation, tools and reverse engineering
 were carried out with an AI assistant (Anthropic's Claude, in Claude Code), under the direction and review of JWS. Full credits are in [CREDITS.md](CREDITS.md).
 
-English editions of four related games are also available:
+English editions of five related games are also available:
 [*The Bistro*](https://github.com/ShinTP-T/the-bistro-english),
+[*The Bistro: Masters of Food & Wine*](https://github.com/ShinTP-T/the-bistro-ps1-english) (PlayStation),
 [*The Bistro: Challenge Taiwan*](https://github.com/ShinTP-T/challenge-taiwan-english),
 [*The Bistro 2*](https://github.com/ShinTP-T/the-bistro-2-english) and
 [*Only You: Hostess Club King*](https://github.com/ShinTP-T/only-you-english).
